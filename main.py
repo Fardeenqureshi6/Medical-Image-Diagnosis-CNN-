@@ -41,3 +41,4 @@ async def upload_documents(files: list[UploadFile] = File(...)):
         return {"status": "success", "files": saved_files}
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc)) from exc
+
